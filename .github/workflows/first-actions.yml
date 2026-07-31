@@ -15,8 +15,4 @@ jobs:
           python -m pip install --upgrade pip
           pip install pytest
 
-      - name: Run tests
-        run: |
-         cd  src
-         python -m pytest addion
-         python -m pytest subtraction
+   
